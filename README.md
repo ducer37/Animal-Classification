@@ -18,4 +18,3 @@ Bạn có thể trải nghiệm ứng dụng trực tiếp tại Hugging Face Sp
 - Đạt độ chính xác cao trên tập dữ liệu.
 - Giao diện người dùng đơn giản, dễ sử dụng thông qua Gradio.
 
-## ⚙️ Cấu Trúc File Dự Án
